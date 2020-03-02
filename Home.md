@@ -1,4 +1,4 @@
-### Small wizzard uz use simple docker command and NAVContainerHelper
+### Small wizard to use simple docker command and NAVContainerHelper
 
 
 Docker simple commands:
